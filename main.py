@@ -36,7 +36,7 @@ def valid_position (pos):
 
     return validPosition
 
-## Ejercicio 3
+## 3.0
 
 # Funciona (cambiar nombres)
 def change_number (board, number: int, pos: Position):
@@ -89,7 +89,7 @@ def ask_number (board, pos: Position):
                         
     return askedNumber
 
-## Ejercicio 4
+## 4.0
 
 # Funciona (cambiar nombres)
 def empty_cell (board, pos: Position) -> bool:  
@@ -118,7 +118,7 @@ def empty_cell (board, pos: Position) -> bool:
 
     return emptyCell
 
-## Ejercicio 5
+## 5.0
 
 # Funciona (cambiar nombres)
 def correct_board (board) -> bool:
@@ -202,7 +202,7 @@ def correct_values (board) -> bool:
 
 ### ETAPA 2 - The Rules
 
-## Ejercicio 6
+## 6.0
 
 # Funciona (cambiar nombres)
 def row_available (board, number, pos: Position) -> bool:
@@ -231,7 +231,7 @@ def row_available (board, number, pos: Position) -> bool:
 
     return rowAvailable
 
-## Ejercicio 7
+## 7.0
 
 # Funciona (cambiar nombres)
 def column_available (board, number, pos: Position) -> bool:
@@ -262,7 +262,7 @@ def column_available (board, number, pos: Position) -> bool:
 
     return columnAvailable
 
-## Ejercicio 8
+## 8.0
 
 # Funciona (cambiar nombres)
 def which_box (pos: Position):
@@ -364,7 +364,7 @@ def box_available (board, number, pos: Position) -> bool:
 
     return boxAvailable
 
-## Ejercicio 9
+## 9.0
 
 # Funciona (cambiar nombres)
 def valid_placement (board, number, pos: Position) -> bool:
@@ -399,7 +399,7 @@ def valid_placement (board, number, pos: Position) -> bool:
 
     return validPlacement
 
-## Ejercicio 10
+## 10.0
 
 # Funciona (cambiar nombres)
 def row_checker (board, number, pos: Position) -> bool:
